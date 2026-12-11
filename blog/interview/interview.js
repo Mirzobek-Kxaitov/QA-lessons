@@ -148,7 +148,7 @@ function render() {
   document.querySelectorAll('[data-i18n]').forEach(node => {node.textContent = t[node.dataset.i18n];});
   document.querySelectorAll('.nav-links a').forEach((node,i) => {node.textContent = t.nav[i];});
   themeButton.title = t.theme; themeButton.setAttribute('aria-label',t.theme);
-  document.querySelector('.hamburger').setAttribute('aria-label',t.menu);
+  document.querySelector('.shell-menu-toggle')?.setAttribute('aria-label',t.menu);
   document.querySelector('.controls').setAttribute('aria-label',t.section);
   byId('level-control').hidden = state.section !== 'interview';
   byId('additional-sources').hidden = state.section === 'faq';
